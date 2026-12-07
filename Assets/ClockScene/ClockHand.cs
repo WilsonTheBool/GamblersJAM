@@ -6,7 +6,7 @@ namespace Assets.ClockScene
 {
     public class ClockHand : MonoBehaviour
     {
-        
+
         
     }
 }
