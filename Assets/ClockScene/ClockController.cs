@@ -18,7 +18,13 @@ namespace Assets.ClockScene
         public Transform hourHand;
         public Transform minuteHand;
 
+        public int displayHours;
+        public int displayMinutes;
 
+        private void Start()
+        {
+            UpdateClock();
+        }
 
         public TimeSpan GetTimeSpan()
         {
@@ -55,9 +61,12 @@ namespace Assets.ClockScene
             var span = GetTimeSpan();
 
             //90/4 
-            hourHand.eulerAngles = new Vector3(0, 0, (float)span.TotalHours * 30f);
+            hourHand.eulerAngles = new Vector3(0, 0, (float)span.TotalHours * -30f);
 
-            minuteHand.eulerAngles = new Vector3(0, 0, (float)span.Minutes * 6f);
+            minuteHand.eulerAngles = new Vector3(0, 0, (float)span.Minutes * -6f);
+
+            displayHours = span.Hours;
+            displayMinutes = span.Minutes;
         }
     }
 }
