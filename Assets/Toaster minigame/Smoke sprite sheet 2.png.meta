@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 9780835e07fc0ae45823d36fb4dad9ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8712884943938899956
+    second: Smoke sprite sheet 2_0
+  - first:
+      213: -8885438489044273536
+    second: Smoke sprite sheet 2_1
+  - first:
+      213: 6606810937785181681
+    second: Smoke sprite sheet 2_2
+  - first:
+      213: 1303798763351359372
+    second: Smoke sprite sheet 2_3
+  - first:
+      213: -7019818677909769094
+    second: Smoke sprite sheet 2_4
+  - first:
+      213: -4457719649664484668
+    second: Smoke sprite sheet 2_5
+  - first:
+      213: 7148208183204280699
+    second: Smoke sprite sheet 2_6
+  - first:
+      213: -848669015659827079
+    second: Smoke sprite sheet 2_7
+  - first:
+      213: 128533918887604155
+    second: Smoke sprite sheet 2_8
+  - first:
+      213: -8630537408052986755
+    second: Smoke sprite sheet 2_9
+  - first:
+      213: 7423883032787060398
+    second: Smoke sprite sheet 2_10
+  - first:
+      213: -9178322306432618033
+    second: Smoke sprite sheet 2_11
+  - first:
+      213: -5710924744967129687
+    second: Smoke sprite sheet 2_12
+  - first:
+      213: -3854841286986418942
+    second: Smoke sprite sheet 2_13
+  - first:
+      213: 3682536156710326335
+    second: Smoke sprite sheet 2_14
+  - first:
+      213: -3754879629660019120
+    second: Smoke sprite sheet 2_15
+  - first:
+      213: -5034758831193902360
+    second: Smoke sprite sheet 2_16
+  - first:
+      213: -3410389644140029051
+    second: Smoke sprite sheet 2_17
+  - first:
+      213: 9129980346966477235
+    second: Smoke sprite sheet 2_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_0
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 14
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffc35491b26ae870800000000000000
+      internalID: 8712884943938899956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_1
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 9
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086bee275c490b480800000000000000
+      internalID: -8885438489044273536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_2
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 45
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5e9d42b8b10bb50800000000000000
+      internalID: 6606810937785181681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_3
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 47
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fb6244116081210800000000000000
+      internalID: 1303798763351359372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_4
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a743983ea18949e90800000000000000
+      internalID: -7019818677909769094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_5
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 52
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca387db89ff222c0800000000000000
+      internalID: -4457719649664484668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 51
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b797e644879833360800000000000000
+      internalID: 7148208183204280699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_7
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 17
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97037b5d60ce834f0800000000000000
+      internalID: -848669015659827079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_8
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 36
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf62e01be4a8c100800000000000000
+      internalID: 128533918887604155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_9
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 31
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cf74434fb2a3880800000000000000
+      internalID: -8630537408052986755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_10
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 36
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6825fe84ee60760800000000000000
+      internalID: 7423883032787060398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_11
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc13a0bbd7c00a080800000000000000
+      internalID: -9178322306432618033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 31
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5fe35c338beb0b0800000000000000
+      internalID: -5710924744967129687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_13
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 38
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2053aa7f54ad08ac0800000000000000
+      internalID: -3854841286986418942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_14
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 11
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305045af1ffa1330800000000000000
+      internalID: 3682536156710326335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_15
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 9
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056a3cbfedcf3ebc0800000000000000
+      internalID: -3754879629660019120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_16
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 12
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e23de0b481f02ab0800000000000000
+      internalID: -5034758831193902360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_17
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 11
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bdc5b00bcdba0d0800000000000000
+      internalID: -3410389644140029051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke sprite sheet 2_18
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 21
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b90c3bb0c434be70800000000000000
+      internalID: 9129980346966477235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Smoke sprite sheet 2_0: 8712884943938899956
+      Smoke sprite sheet 2_1: -8885438489044273536
+      Smoke sprite sheet 2_10: 7423883032787060398
+      Smoke sprite sheet 2_11: -9178322306432618033
+      Smoke sprite sheet 2_12: -5710924744967129687
+      Smoke sprite sheet 2_13: -3854841286986418942
+      Smoke sprite sheet 2_14: 3682536156710326335
+      Smoke sprite sheet 2_15: -3754879629660019120
+      Smoke sprite sheet 2_16: -5034758831193902360
+      Smoke sprite sheet 2_17: -3410389644140029051
+      Smoke sprite sheet 2_18: 9129980346966477235
+      Smoke sprite sheet 2_2: 6606810937785181681
+      Smoke sprite sheet 2_3: 1303798763351359372
+      Smoke sprite sheet 2_4: -7019818677909769094
+      Smoke sprite sheet 2_5: -4457719649664484668
+      Smoke sprite sheet 2_6: 7148208183204280699
+      Smoke sprite sheet 2_7: -848669015659827079
+      Smoke sprite sheet 2_8: 128533918887604155
+      Smoke sprite sheet 2_9: -8630537408052986755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
