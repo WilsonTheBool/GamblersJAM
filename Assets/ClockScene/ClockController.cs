@@ -1,5 +1,6 @@
 ﻿using System;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 namespace Assets.ClockScene
@@ -20,6 +21,8 @@ namespace Assets.ClockScene
 
         public int displayHours;
         public int displayMinutes;
+
+        public UnityEvent NeededTimeSet;
 
         private void Start()
         {
@@ -63,10 +66,39 @@ namespace Assets.ClockScene
             //90/4 
             hourHand.eulerAngles = new Vector3(0, 0, (float)span.TotalHours * -30f);
 
-            minuteHand.eulerAngles = new Vector3(0, 0, (float)span.Minutes * -6f);
+            minuteHand.eulerAngles = new Vector3(0, 0, span.Minutes * -6f + span.Seconds * -0.1f);
 
             displayHours = span.Hours;
             displayMinutes = span.Minutes;
+
+            
         }
+
+        float waitDelay = 1f;
+
+        bool canInvoke = true;
+
+        private void FixedUpdate()
+        {
+            if ((displayHours == 11 || displayHours == 23) && (displayMinutes == 10 || displayMinutes == 9 || displayMinutes == 11))
+            {
+                waitDelay -= Time.fixedDeltaTime;
+
+                if(waitDelay < 0)
+                {
+                    if (canInvoke)
+                    {
+                        canInvoke = false;
+                        NeededTimeSet.Invoke();
+                    }
+                    
+                }
+            }
+            else
+            {
+                waitDelay = 1f;
+            }
+        }
+
     }
 }

@@ -21,7 +21,7 @@ namespace Assets.GameFidgets
         [SerializeField] private InputActionReference dragAction;
 
         private Camera _camera;
-        private Rigidbody2D _selectedRigidbody;
+        public Rigidbody2D _selectedRigidbody;
         private GameObject _selectedObject;
         private Vector2 _grabOffset;
         private float _grabDistance;
