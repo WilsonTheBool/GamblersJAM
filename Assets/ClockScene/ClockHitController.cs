@@ -1,10 +1,11 @@
 ﻿using System;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 namespace Assets.ClockScene
 {
-    internal class ClockHitController: MonoBehaviour
+    public class ClockHitController: MonoBehaviour
     {
         [SerializeField] Camera camera;
 
@@ -21,12 +22,16 @@ namespace Assets.ClockScene
 
         [SerializeField] float clockHitRotTime;
 
+        public UnityEvent ClockHit;
+
         private void OnCollisionEnter2D(Collision2D collision)
         {
             if (collision.collider == PlayerFistCollider)
             {
                 if(collision.rigidbody.linearVelocityX >= minimumVelocity || displayVelocity.x >= minimumVelocity)
                 {
+
+                    ClockHit.Invoke();
                     //Hit
                     LeanTween.cancel(clock);
                     LeanTween.move(clock, transform.position + clockHitMove, clockHitMoveTime);

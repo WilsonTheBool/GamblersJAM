@@ -13,6 +13,10 @@ namespace Assets.GameFidgets
 
         [SerializeField] float linearDumpingIncrease;
 
+        [SerializeField] bool usePush;
+
+        [SerializeField] float linearVelocityChange;
+
         private void Awake()
         {
             collider = GetComponent<Collider2D>();
@@ -20,17 +24,22 @@ namespace Assets.GameFidgets
 
         private void OnTriggerEnter2D(Collider2D collision)
         {
+            if(collision.attachedRigidbody.gameObject.CompareTag("Slider"))
             arm.dragDamping += linearDumpingIncrease;
         }
 
         private void OnTriggerStay2D(Collider2D collision)
         {
-           
+            if (usePush)
+            {
+                collision.attachedRigidbody.linearVelocityX += linearVelocityChange;
+             }
         }
 
         private void OnTriggerExit2D(Collider2D collision)
         {
-            arm.dragDamping -= linearDumpingIncrease;
+            if (collision.attachedRigidbody.gameObject.CompareTag("Slider"))
+                arm.dragDamping -= linearDumpingIncrease;
         }
     }
 }

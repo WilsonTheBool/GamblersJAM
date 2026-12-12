@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace Assets.ClockScene.Animators
 {
-    internal class SleepParticlesAnimator: MonoBehaviour
+    public class SleepParticlesAnimator: MonoBehaviour
     {
         public GameObject prefab;
 
