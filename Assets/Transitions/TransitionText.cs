@@ -20,6 +20,7 @@ namespace Assets.Transitions
         private void Awake()
         {
             text = GetComponent<TMP_Text>();
+            d = delay;
         }
 
         private void FixedUpdate()

@@ -6,7 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Wilson_TestingScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/ClockScene/MainClockScene.unity
+    guid: 2233752a0ea81c143b266c61a60ed7f3
+  - enabled: 1
+    path: Assets/Toaster minigame/ToasterScene.unity
+    guid: 3f5a445d08d391a42a2424c4728527d9
+  - enabled: 1
+    path: Assets/TV Minigame/TV_Scene.unity
+    guid: 5667d9800c1687b4c8ae32acd77fcb66
+  - enabled: 1
+    path: Assets/Scenes/SugarScene.unity
+    guid: 0d3bd3a38a7494347b2b0bc75c1561c7
+  - enabled: 1
+    path: Assets/Scenes/EndScene.unity
+    guid: d1fb9697624cc994682fa770798754c0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

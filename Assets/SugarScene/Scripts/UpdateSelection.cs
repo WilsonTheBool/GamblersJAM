@@ -13,7 +13,13 @@ public class UpdateSelection : MonoBehaviour
             Debug.Log("Finish");
             selector.IncreaseIndex();
             selector.UpdateRB();
-            Destroy(gameObject);
+
+            var rb = gameObject.GetComponent<Rigidbody2D>();
+            rb.linearVelocityX = Mathf.Min(rb.linearVelocityX, 1);
+            rb.linearDamping = 30f;
+
+            LeanTween.scale(gameObject, new Vector3(0.02f, 0.02f, 1), 3).setOnComplete(()=>Destroy(gameObject));
+            //Destroy(gameObject);
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Assets.Transitions;
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -17,6 +18,8 @@ namespace Assets.GameFidgets
 
         [SerializeField] float linearVelocityChange;
 
+        public PlaySound soundOnTrigger;
+
         private void Awake()
         {
             collider = GetComponent<Collider2D>();
@@ -24,8 +27,12 @@ namespace Assets.GameFidgets
 
         private void OnTriggerEnter2D(Collider2D collision)
         {
-            if(collision.attachedRigidbody.gameObject.CompareTag("Slider"))
-            arm.dragDamping += linearDumpingIncrease;
+            if (collision.attachedRigidbody.gameObject.CompareTag("Slider"))
+            {
+                arm.dragDamping += linearDumpingIncrease;
+                
+            }
+            
         }
 
         private void OnTriggerStay2D(Collider2D collision)
@@ -39,7 +46,11 @@ namespace Assets.GameFidgets
         private void OnTriggerExit2D(Collider2D collision)
         {
             if (collision.attachedRigidbody.gameObject.CompareTag("Slider"))
+            {
                 arm.dragDamping -= linearDumpingIncrease;
+                soundOnTrigger?.Play();
+            }
+                
         }
     }
 }

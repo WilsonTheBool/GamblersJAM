@@ -48,10 +48,14 @@ namespace Assets.ClockScene
                     if(hit.collider == hourGear)
                     {
                         totalMinutes += hourChangeSpeed * Time.deltaTime * Mathf.Sign(scroll.y);
+                        hourGear.transform.Rotate(new Vector3(0, 0, Mathf.Sign(scroll.y) * 10f));
+                        minuteGear.transform.Rotate(new Vector3(0, 0, Mathf.Sign(scroll.y) * 600f));
                     }
                     else if (hit.collider == minuteGear)
                     {
                         totalMinutes += minuteChangeSpeed * Time.deltaTime * Mathf.Sign(scroll.y);
+                        hourGear.transform.Rotate(new Vector3(0, 0, Mathf.Sign(scroll.y) * -2f));
+                        minuteGear.transform.Rotate(new Vector3(0, 0, Mathf.Sign(scroll.y) * 10f));
                     }
                 }
 
@@ -89,6 +93,13 @@ namespace Assets.ClockScene
                     if (canInvoke)
                     {
                         canInvoke = false;
+
+                        if(hourGear != null && minuteGear != null)
+                        {
+                            hourGear.enabled = false;
+                            minuteGear.enabled = false;
+                        }
+
                         NeededTimeSet.Invoke();
                     }
                     
