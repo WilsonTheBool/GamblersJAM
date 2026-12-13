@@ -1,6 +1,9 @@
 ﻿using Assets.GameFidgets;
+using Assets.Transitions;
 using System.Collections;
+
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace Assets.Toaster_minigame
 {
@@ -48,6 +51,11 @@ namespace Assets.Toaster_minigame
         public Material spriteDefault;
         public Material outlineMat;
 
+        public GameObject makeToasText;
+        public GameObject elevenText;
+
+        public TransitionScreen endScreen;
+
 
         private void Start()
         {
@@ -65,13 +73,20 @@ namespace Assets.Toaster_minigame
             power_slider_collider.enabled = false;
 
             start_slider.GetComponent<SpriteRenderer>().material = outlineMat;
-            
+
+
+            makeToasText.SetActive(true);
+
         }
 
         public void Start_Phase_2()
         {
             start_slider.constraints = RigidbodyConstraints2D.FreezeAll;
             start_slider_collider.enabled=false;
+
+            toaster_Start.Play();
+
+            mouseCOntrolls.gameObject.SetActive(false);
 
             coockPAnnel.gameObject.SetActive(true);
 
@@ -80,9 +95,25 @@ namespace Assets.Toaster_minigame
             Bread_1.enabled = false;
             Bread_2.enabled = false;
 
+            makeToasText.SetActive(false);
+
             start_slider.GetComponent<SpriteRenderer>().material = spriteDefault;
             power_slider.GetComponent<SpriteRenderer>().material = outlineMat;
         }
+
+        public SpriteRenderer window;
+        public Sprite num;
+
+        public GameObject lastNum;
+
+        public GameObject mouseCOntrolls;
+
+        public PlaySound toaster_Start;
+        public PlaySound toaster_Fire;
+        public PlaySound toaster_Explode;
+        public PlaySound BreadFall;
+        public PlaySound clapping;
+
 
         public void StartPhase_3()
         {
@@ -91,6 +122,9 @@ namespace Assets.Toaster_minigame
             power_slider_collider.enabled = false;
             start_slider_collider.enabled = true;
 
+            toaster_Fire.Play();
+            toaster_Explode.Play();
+
             Bread_1_Sprite.color = new Color(0.05f, 0.05f, 0.05f);
             Bread_2_Sprite.color = new Color(0.05f, 0.05f, 0.05f);
 
@@ -98,6 +132,10 @@ namespace Assets.Toaster_minigame
             start_slider.AddForceY(5000, ForceMode2D.Force);
 
             power_slider.GetComponent<SpriteRenderer>().material = spriteDefault;
+
+            window.sprite = num;
+
+            lastNum.SetActive(false);
 
             //SmokeSource?.StopSmoke();
             SmokeSource.spawnDelay *= 5;
@@ -111,8 +149,27 @@ namespace Assets.Toaster_minigame
             LeanTween.rotateZ(Bread_1.gameObject, breadRotation, breadMoveTime);
 
 
-            LeanTween.move(BradFall_1, BradFallPos_1, breadFallTime).setDelay(SecondBreadDelayFallTime).setEaseInBack();
-            LeanTween.move(BradFall_2, BradFallPos_2, breadFallTime).setDelay(SecondBreadDelayFallTime + 0.25f).setEaseInBack();
+            LeanTween.move(BradFall_1, BradFallPos_1, breadFallTime).setDelay(SecondBreadDelayFallTime).setEaseInBack().setOnComplete(BreadFall.Play);
+            LeanTween.move(BradFall_2, BradFallPos_2, breadFallTime).setDelay(SecondBreadDelayFallTime + 0.25f).setEaseInBack().setOnComplete(()=> StartCoroutine(EndANim()));
+        }
+
+        public ChangeScene ChangeScene;
+
+        IEnumerator EndANim()
+        {
+            elevenText.SetActive(true);
+
+            BreadFall.Play();
+
+            endScreen.Activate();
+
+            clapping.Play();
+
+            yield return new WaitForSeconds(5f);
+
+            
+
+            ChangeScene?.LoadScene();
         }
     }
 }

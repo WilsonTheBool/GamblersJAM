@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 7a1c19293622a5b41a8ee8e864c1259b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2865980505408911373
+    second: Heart poping anim_0
+  - first:
+      213: -7628316466287540761
+    second: Heart poping anim_1
+  - first:
+      213: 3967045604082811198
+    second: Heart poping anim_2
+  - first:
+      213: -5522893674850306641
+    second: Heart poping anim_3
+  - first:
+      213: -8719911487421133088
+    second: Heart poping anim_4
+  - first:
+      213: -1259870331354508487
+    second: Heart poping anim_5
+  - first:
+      213: -824936660405977683
+    second: Heart poping anim_6
+  - first:
+      213: 5815691207395632287
+    second: Heart poping anim_7
+  - first:
+      213: -4648496597637346195
+    second: Heart poping anim_8
+  - first:
+      213: -3197287278194085005
+    second: Heart poping anim_9
+  - first:
+      213: -3107854123369495361
+    second: Heart poping anim_10
+  - first:
+      213: -6077899494343495090
+    second: Heart poping anim_11
+  - first:
+      213: 6250534230940424906
+    second: Heart poping anim_12
+  - first:
+      213: 89717190396860768
+    second: Heart poping anim_13
+  - first:
+      213: 7134268411021403594
+    second: Heart poping anim_14
+  - first:
+      213: 2762129359335584788
+    second: Heart poping anim_15
+  - first:
+      213: 2193002025977306734
+    second: Heart poping anim_16
+  - first:
+      213: 1108941321514395789
+    second: Heart poping anim_17
+  - first:
+      213: 2158563337829467205
+    second: Heart poping anim_18
+  - first:
+      213: -3046694673493513665
+    second: Heart poping anim_19
+  - first:
+      213: -5884796553508965037
+    second: Heart poping anim_20
+  - first:
+      213: 9216711143062960511
+    second: Heart poping anim_21
+  - first:
+      213: 8538812889212137803
+    second: Heart poping anim_22
+  - first:
+      213: -7734782678182714928
+    second: Heart poping anim_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Heart poping anim_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08b716c51206c720800000000000000
+      internalID: 2865980505408911373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e50ba82796c22690800000000000000
+      internalID: -7628316466287540761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31812765f6cd0730800000000000000
+      internalID: 3967045604082811198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_3
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5bb4ad67dba53b0800000000000000
+      internalID: -5522893674850306641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_4
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 0
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee4a67c3b6acf680800000000000000
+      internalID: -8719911487421133088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_5
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9339f84db9a048ee0800000000000000
+      internalID: -1259870331354508487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 0
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadfd426a7c3d84f0800000000000000
+      internalID: -824936660405977683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94ed2c175c75b050800000000000000
+      internalID: 5815691207395632287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_8
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cc63629f83d7fb0800000000000000
+      internalID: -4648496597637346195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_9
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 2
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373bd521924f0a3d0800000000000000
+      internalID: -3197287278194085005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_10
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb404d2142faed4d0800000000000000
+      internalID: -3107854123369495361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 0
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42312bac96f6aba0800000000000000
+      internalID: -6077899494343495090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_12
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca9f9b24cb5eb650800000000000000
+      internalID: 6250534230940424906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_13
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 0
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069d9df2f4dbe3100800000000000000
+      internalID: 89717190396860768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_14
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 0
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5a8332253020360800000000000000
+      internalID: 7134268411021403594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_15
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414ffd6940e055620800000000000000
+      internalID: 2762129359335584788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_16
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ed61e39bb1f6e10800000000000000
+      internalID: 2193002025977306734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_17
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d882e99a140c36f00800000000000000
+      internalID: 1108941321514395789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_18
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 9
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544c1805be1c4fd10800000000000000
+      internalID: 2158563337829467205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_19
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 2
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a28572657f7b5d0800000000000000
+      internalID: -3046694673493513665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_20
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355b7aca6b0055ea0800000000000000
+      internalID: -5884796553508965037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_21
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79f6afc3f558ef70800000000000000
+      internalID: 9216711143062960511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_22
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4134090515ff7670800000000000000
+      internalID: 8538812889212137803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart poping anim_23
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d12314822888a490800000000000000
+      internalID: -7734782678182714928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Heart poping anim_0: 2865980505408911373
+      Heart poping anim_1: -7628316466287540761
+      Heart poping anim_10: -3107854123369495361
+      Heart poping anim_11: -6077899494343495090
+      Heart poping anim_12: 6250534230940424906
+      Heart poping anim_13: 89717190396860768
+      Heart poping anim_14: 7134268411021403594
+      Heart poping anim_15: 2762129359335584788
+      Heart poping anim_16: 2193002025977306734
+      Heart poping anim_17: 1108941321514395789
+      Heart poping anim_18: 2158563337829467205
+      Heart poping anim_19: -3046694673493513665
+      Heart poping anim_2: 3967045604082811198
+      Heart poping anim_20: -5884796553508965037
+      Heart poping anim_21: 9216711143062960511
+      Heart poping anim_22: 8538812889212137803
+      Heart poping anim_23: -7734782678182714928
+      Heart poping anim_3: -5522893674850306641
+      Heart poping anim_4: -8719911487421133088
+      Heart poping anim_5: -1259870331354508487
+      Heart poping anim_6: -824936660405977683
+      Heart poping anim_7: 5815691207395632287
+      Heart poping anim_8: -4648496597637346195
+      Heart poping anim_9: -3197287278194085005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

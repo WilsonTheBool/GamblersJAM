@@ -1,3 +1,4 @@
+using Assets.Transitions;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,6 +19,8 @@ public class SugarMovement : MonoBehaviour
     [SerializeField] private float timeGap = 0.05f;
 
     private LineRenderer line;
+
+    public PlaySound launchSound;
 
     void Start()
     {
@@ -60,6 +63,8 @@ public class SugarMovement : MonoBehaviour
             pos1 = Vector2.zero;
             pos2 = Vector2.zero;
             HideTrayectory();
+
+            launchSound.Play();
         }
     }
     private void DrawTrayectory(Vector2 impulse)

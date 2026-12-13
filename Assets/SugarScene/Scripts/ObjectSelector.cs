@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine.Events;
 
 public class ObjectSelector : MonoBehaviour
 {
@@ -10,14 +11,22 @@ public class ObjectSelector : MonoBehaviour
     public int SelectedIndex => selectedIndex;
     public Rigidbody2D SelectedObject => objects[selectedIndex];
 
+    public UnityEvent<int> onUpdate = new();
+
     public void IncreaseIndex()
     {
-        if(selectedIndex == objects.Count - 1)
+        if (selectedIndex == objects.Count - 1)
         {
-            // Win logic
+            onUpdate.Invoke(11);
             Debug.Log("Win");
         }
-        else selectedIndex++;
+        else
+        {
+            selectedIndex++;
+            onUpdate.Invoke(selectedIndex);
+        }
+
+        
     }
 
     public void UpdateRB()

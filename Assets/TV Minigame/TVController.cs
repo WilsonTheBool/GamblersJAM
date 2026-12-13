@@ -1,4 +1,5 @@
-﻿using Assets.TV_Minigame;
+﻿using Assets.Transitions;
+using Assets.TV_Minigame;
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -39,6 +40,16 @@ public class TVController : MonoBehaviour
 
     public GameObject nosignal;
 
+    public GameObject TitleText;
+    public GameObject TitleElevenText;
+
+    public TransitionScreen endScreen;
+
+    public PlaySound clapping;
+    public PlaySound explosion;
+    public PlaySound volumeSound;
+
+
     private void Start()
     {
         TVVolume.UpdateVolume(0);
@@ -52,6 +63,13 @@ public class TVController : MonoBehaviour
         {
             curentVolume++;
 
+            volumeSound.Play();
+
+            if (curentVolume == 1)
+            {
+                TitleText.gameObject.SetActive(false);
+            }
+
             TVVolume.UpdateVolume(curentVolume);
 
             speaker_0.UpdateAnim(curentVolume);
@@ -63,6 +81,11 @@ public class TVController : MonoBehaviour
             {
                 speaker_0.BreakDown();
                 speaker_1.BreakDown();
+
+                explosion.Play();
+
+                MusicSoundController.instance.StopMusic();
+
                 screen.gameObject.SetActive(false);
 
                 for (int i = 0; i < remote.transform.childCount; i++)
@@ -73,6 +96,8 @@ public class TVController : MonoBehaviour
                 nosignal.SetActive(true);
 
                 maxVolumeAchived.Invoke();
+
+                StartCoroutine(EndAnim());
             }
         }
         else
@@ -81,6 +106,26 @@ public class TVController : MonoBehaviour
         }
 
 
+    }
+
+    public ChangeScene ChangeScene;
+
+    IEnumerator EndAnim()
+    {
+        TVVolume.gameObject.transform.parent.gameObject.SetActive(false);
+
+
+        yield return new WaitForSeconds(2f);
+
+        TitleElevenText.gameObject.SetActive(true);
+
+        clapping.Play();
+
+        endScreen.Activate();
+
+        yield return new WaitForSeconds(6f);
+
+        ChangeScene.LoadScene();
     }
 
     public void OpenPopUp(TVPopup tVPopup)
