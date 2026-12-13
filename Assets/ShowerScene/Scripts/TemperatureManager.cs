@@ -19,6 +19,18 @@ public class TemperatureManager : MonoBehaviour
     [SerializeField] private TMP_Text temperatureText;
     [SerializeField] private TMP_Text flowText;
 
+    private float totalFlow;
+
+    [SerializeField] private ParticleSystem waterParticles;
+    [SerializeField] private float maxEmission = 250f;
+
+    [SerializeField] private AudioSource waterAudio;
+    [SerializeField] private float maxVolume = 1f;
+
+    [SerializeField] private float winnngTime = 3f;
+    private float winningTimer = 0f;
+    private bool won = false;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -29,6 +41,7 @@ public class TemperatureManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (won) return;
         targetTemperature = GetTemperature();
 
         currentTemperature = Mathf.Lerp(
@@ -38,13 +51,31 @@ public class TemperatureManager : MonoBehaviour
         );
 
         UpdateUI();
+        UpdateWater();
+
+        if (Mathf.RoundToInt(currentTemperature) == 11 &&
+        Mathf.RoundToInt(hot.Opening * 10 + cold.Opening * 10) == 11)
+        {
+            winningTimer += Time.deltaTime;
+            Debug.Log(winningTimer);
+            if (winningTimer >= winnngTime)
+            {
+                won = true;
+                Debug.Log("Won");
+                // Winning logic
+            }
+        }
+        else
+        {
+            winningTimer = 0f;
+        }
 
         //Debug.Log("Current Temperature: " + currentTemperature);
     }
 
     private float GetTemperature()
     {
-        float totalFlow = hot.Opening + cold.Opening;
+        totalFlow = hot.Opening + cold.Opening;
 
         return totalFlow == 0f ? 0f : (
             hot.Opening * hotTemperature +
@@ -56,5 +87,12 @@ public class TemperatureManager : MonoBehaviour
     {
         temperatureText.text = $"Temperature: {Mathf.RoundToInt(currentTemperature)}°";
         flowText.text = $"Preassure: {Mathf.RoundToInt(hot.Opening*10 + cold.Opening*10)} Pa";
+    }
+
+    void UpdateWater()
+    {
+        ParticleSystem.EmissionModule emission = waterParticles.emission;
+        emission.rateOverTime = Mathf.Clamp01(totalFlow / 2f) * maxEmission;
+        waterAudio.volume = Mathf.Clamp01(totalFlow / 2f) * maxVolume;
     }
 }
